@@ -17,6 +17,8 @@ An invalid product ID returns `200` with an empty body instead of `400` or `404`
 GitHub Actions runs the tests on every push to `main` and on pull requests, and uploads a JUnit report.
 
 ## Open and run in PyCharm
+<img width="1717" height="817" alt="image" src="https://github.com/user-attachments/assets/8e72745e-48c6-4437-806b-96a58db86757" />
+
 
 1. **File > Open**, and choose this `playwright-api-tests` folder.
 2. **Settings > Python > Interpreter > Add Interpreter > Add Local Interpreter**, and create a virtualenv in `.venv` (in older versions the interpreter page is under *Project*).
